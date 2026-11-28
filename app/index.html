@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Lantern — Real Black Friday deals, checked</title>
+<meta name="description" content="A Black Friday deal finder: real deals at named stores, each with its sale price, usual price, discount, store link and check time.">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">🏮</span>
+      <a class="brand-name" href="#/">Deal Lantern</a>
+      <span class="brand-tag">Black Friday 2026</span>
+    </div>
+    <p>Every real Black Friday and Cyber Monday deal worth your money, found and checked by hand — each with its store, its sale price, its usual price, and an honest signal for whether it is really a deal.</p>
+    <div class="fresh-line"><strong>Fresh:</strong> <span id="checked-line"></span></div>
+  </div>
+</header>
+
+<section class="controls" aria-label="Find a deal">
+  <div class="controls-card">
+    <div class="search-row">
+      <label class="search-box"><span aria-hidden="true">🔍</span><input id="search" type="search" placeholder="Search deals, stores, categories…" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="categories" aria-label="Categories"></div>
+    <div class="select-row">
+      <label>Store
+        <select id="store"></select>
+      </label>
+      <label>Discount
+        <select id="discount"></select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="verdict">Best verdict first</option>
+          <option value="discount">Biggest discount</option>
+          <option value="low">Lowest price</option>
+          <option value="high">Highest price</option>
+          <option value="store">Store A–Z</option>
+        </select>
+      </label>
+    </div>
+    <div class="count-line" id="count"></div>
+  </div>
+</section>
+
+<main id="app"></main>
+
+<section class="method">
+  <h2>How this board was checked</h2>
+  <p>Each price was read from a deals roundup that names the store and shows both prices, on 28 November 2026. No product, store, price or link on this board comes from anywhere else.</p>
+  <p>The verdict on each deal is the board's own reading of the evidence: <strong>New low</strong> where a source said the price had never been lower, <strong>Strong price</strong> for a deep cut off a stable usual price, <strong>Routine sale</strong> for a real but small cut.</p>
+  <p>Store links go to the store's own search page for the exact product. Prices move during the sale — the store page is the final word.</p>
+</section>
+
+<footer class="footer">Deal Lantern — an independent deal finder. Not affiliated with any store named here.</footer>
+</body>
+</html>
